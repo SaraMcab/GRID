@@ -1,0 +1,156 @@
+<!-- todo lo que se escriba en este doc, ya va a traer todos los estilos del bootstrap -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/mystyle.css">
+
+	<title>GRID DE BOOTSTRAP</title>
+</head>
+<body>
+
+	<div class="container">
+            <div class="row mt-3">
+                <div class="col">
+                    <div class="carousel slide carousel-fade" id="mycarousel" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="3000">
+                                <div class="carousel-caption">
+                                    <h5>Programación Web 2026</h5>
+                                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eius, vero mollitia magnam sapiente quaerat cumque praesentium deserunt deleniti consectetur possimus delectus, sint commodi ratione nobis, rerum, rem libero molestiae facere!</p>
+                                </div>
+                                <img class="img-fluid" src="img/carousel1.jpg" alt="">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img class="img-fluid" src="img/carousel2.jpg" alt="">
+                            </div>
+                            <div class="carousel-item" data-bs-interval="3000">
+                                <img class="img-fluid" src="img/carousel3.jpg" alt="">
+                            </div>
+                        </div>
+ 
+                        <!-- Controles -->
+                        <button
+                            class="carousel-control-prev"
+                            type="button"
+                            data-bs-target="#mycarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+ 
+                        <button
+                            class="carousel-control-next"
+                            type="button"
+                            data-bs-target="#mycarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+ 
+                        <!-- Indicadores -->
+                        <div class="carousel-indicators">
+                            <button
+                                type="button"
+                                class="active"
+                                data-bs-target="#mycarousel"
+                                data-bs-slide-to="0"
+                                aria-label="Slide 1">
+                            </button>
+                            <button
+                                type="button"
+                                class="active"
+                                data-bs-target="#mycarousel"
+                                data-bs-slide-to="1"
+                                aria-label="Slide 2">
+                            </button>
+                            <button
+                                type="button"
+                                class="active"
+                                data-bs-target="#mycarousel"
+                                data-bs-slide-to="2"
+                                aria-label="Slide 3">
+                            </button>
+                        </div>
+ 
+ 
+ 
+                    </div>
+                </div>
+   
+            </div>
+	
+	<!-- siempre deben tener container, row y col -->
+	<div class="container">
+		<header class="row">
+			<!-- en automático abarca las 12 columnas de una pantalla normal -->
+			<div class="col">
+				<h1>Titulo</h1>
+				<p>12 columnas</p>
+			</div>
+		</header>
+	</div>
+
+	<section class="contenedor-main row align-items-center">
+		<main class="col-md-8">
+			<h2>MAIN</h2>
+			<p class="d-done d-md-block">8 columnas</p>
+			<p class="d-block d-md-none">12 columnas</p>
+			<p>Lorem ipsum dolor, sit amet consectetur, adipisicing elit. Praesentium ab porro iste quia! Incidunt aut, placeat enim deleniti? Consequuntur officiis, expedita odit voluptatum sit rerum iusto ab eaque minima fugiat.
+			Voluptatibus illum ipsa quaerat qui blanditiis! At, nisi dicta natus perferendis corrupti, ipsam magni maiores accusantium praesentium voluptate sequi, eius reiciendis aliquam debitis beatae, dolorem sed pariatur cupiditate fugiat earum?
+			Beatae quae voluptate optio distinctio ipsam ipsum est deserunt fuga id! Labore ex, quia laboriosam adipisci voluptate vitae maxime ea? Placeat dolor minus, eius, asperiores voluptatibus suscipit eos porro impedit.
+			Ut dolor vero culpa. Amet, non. Quis molestias mollitia magni soluta similique, illo commodi ipsam officia cum ipsa suscipit, quas! Velit amet blanditiis earum praesentium. Quo ullam, vel dolore dignissimos.
+			Recusandae vitae esse ratione sunt facere libero autem nostrum voluptatem deleniti placeat eligendi, magni qui dolores quasi quas. Nemo ab soluta ut numquam labore cupiditate molestiae, dolore sint quasi quibusdam.</p>
+		</main>
+
+		<aside class="col-md-4">
+			<h3>ASIDE</h3>
+			<p class="d-done d-md-block">4 columnas</p>
+			<p class="d-block d-md-none">12 columnas</p>
+		</aside>
+	</section>
+
+	<section class="row widgets justify-content-between">
+		<!-- son los tamaños que se le pueden poner para que sea adaptativo -->
+		<div class="col-12 col-md-4 col-lg-3">
+			<p class="d-none d-lg-block">3 Columnas</p>
+			<p class="d-none d-md-block">4 Columnas</p>
+			<p class="d-block d-md-none">12 Columnas</p>
+
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, impedit itaque necessitatibus, repellat expedita sequi, architecto laboriosam pariatur placeat eum labore aperiam non atque veniam, quibusdam voluptatibus earum totam! Magni?
+			A neque commodi nisi quasi temporibus ab quibusdam vero rem, voluptatum quae amet nobis expedita eveniet velit debitis consequatur fugit fugiat. Consectetur, tempora, mollitia. Iusto iure, inventore necessitatibus impedit provident.</p>
+		</div>
+
+		<div class="col-12 col-md-4 col-lg-3">
+			<p class="d-none d-lg-block">3 Columnas</p>
+			<p class="d-none d-md-block">4 Columnas</p>
+			<p class="d-block d-md-none">12 Columnas</p>
+
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, impedit itaque necessitatibus, repellat expedita sequi, architecto laboriosam pariatur placeat eum labore aperiam non atque veniam, quibusdam voluptatibus earum totam! Magni?
+			A neque commodi nisi quasi temporibus ab quibusdam vero rem, voluptatum quae amet nobis expedita eveniet velit debitis consequatur fugit fugiat. Consectetur, tempora, mollitia. Iusto iure, inventore necessitatibus impedit provident.</p>
+		</div>
+
+		<div class="col-12 col-md-4 col-lg-3">
+			<p class="d-none d-lg-block">3 Columnas</p>
+			<p class="d-none d-md-block">4 Columnas</p>
+			<p class="d-block d-md-none">12 Columnas</p>
+
+			<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, impedit itaque necessitatibus, repellat expedita sequi, architecto laboriosam pariatur placeat eum labore aperiam non atque veniam, quibusdam voluptatibus earum totam! Magni?
+			A neque commodi nisi quasi temporibus ab quibusdam vero rem, voluptatum quae amet nobis expedita eveniet velit debitis consequatur fugit fugiat. Consectetur, tempora, mollitia. Iusto iure, inventore necessitatibus impedit provident.</p>
+		</div>
+
+	</section>
+
+	<footer class="row">
+		<div class="col">
+			<h4>Footer</h4>
+			<p>12 Columnas</p>
+		</div>
+	</footer>
+
+	<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

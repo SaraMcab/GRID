@@ -1,0 +1,271 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"trans",
+				"translate()"
+			],
+			[
+				"5",
+				"50"
+			],
+			[
+				"ven",
+				"vengadores.jpg"
+			],
+			[
+				"blo",
+				"block"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "index.html",
+			"settings":
+			{
+				"buffer_size": 395,
+				"encoding": "UTF-8",
+				"line_ending": "Windows"
+			},
+			"undo_stack":
+			[
+				[
+					3,
+					1,
+					"paste",
+					null,
+					"AQAAAAAAAAAAAAAAPQcAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					12,
+					1,
+					"cut",
+					null,
+					"AQAAAEYBAAAAAAAARgEAAAAAAACyBQAAPGgxPkJvb3RzdHJhcDwvaDE+CgoJPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gYnRuLXByaW1hcnkiPkNvbG9yIFByaW1hcnk8L2J1dHRvbj4KCTxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuIGJ0bi1zZWNvbmRhcnkiPkNvbG9yIFNlY29uZGFyeTwvYnV0dG9uPgoJPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gYnRuLXN1Y2Nlc3MiPlN1Y2Nlc3M8L2J1dHRvbj4KCTxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuIGJ0bi1kYW5nZXIiPkRhbmdlcjwvYnV0dG9uPgoJPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJidG4gYnRuLXdhcm5pbmciPldhcm5pbmc8L2J1dHRvbj4KCTxidXR0b24gdHlwZT0iYnV0dG9uIiBjbGFzcz0iYnRuIGJ0bi1pbmZvIj5JbmZvPC9idXR0b24+Cgk8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBidG4tbGlnaHQiPkxpZ2h0PC9idXR0b24+Cgk8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImJ0biBidG4tZGFyayI+RGFyazwvYnV0dG9uPgoKCgk8ZGl2IGNsYXNzPSJkLWZsZXggZ2FwLTIganVzdGlmeS1jb250ZW50LWNlbnRlciBweS01Ij4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIGJ0bi1wcmltYXJ5IHJvdW5kZWQtcGlsbCBweC0zIiB0eXBlPSJidXR0b24iPgogICAgICAgIFByaW1hcnkKICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tc2Vjb25kYXJ5IHJvdW5kZWQtcGlsbCBweC0zIiB0eXBlPSJidXR0b24iPgogICAgICAgIFNlY29uZGFyeQogICAgICA8L2J1dHRvbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIGJ0bi1zdWNjZXNzIHJvdW5kZWQtcGlsbCBweC0zIiB0eXBlPSJidXR0b24iPgogICAgICAgIFN1Y2Nlc3MKICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tZGFuZ2VyIHJvdW5kZWQtcGlsbCBweC0zIiB0eXBlPSJidXR0b24iPgogICAgICAgIERhbmdlcgogICAgICA8L2J1dHRvbj4KICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIGJ0bi13YXJuaW5nIHJvdW5kZWQtcGlsbCBweC0zIiB0eXBlPSJidXR0b24iPgogICAgICAgIFdhcm5pbmcKICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4taW5mbyByb3VuZGVkLXBpbGwgcHgtMyIgdHlwZT0iYnV0dG9uIj5JbmZvPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tbGlnaHQgcm91bmRlZC1waWxsIHB4LTMiIHR5cGU9ImJ1dHRvbiI+CiAgICAgICAgTGlnaHQKICAgICAgPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tZGFyayByb3VuZGVkLXBpbGwgcHgtMyIgdHlwZT0iYnV0dG9uIj5EYXJrPC9idXR0b24+CiAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tbGluayByb3VuZGVkLXBpbGwgcHgtMyIgdHlwZT0iYnV0dG9uIj5MaW5rPC9idXR0b24+CiAgICA8L2Rpdj4K",
+					"AQAAAAAAAAABAAAARgEAAAAAAAD4BgAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Package Control: ",
+				"Package Control: List Packages"
+			],
+			[
+				"Package Control: int",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: i",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/diana/Desktop/PROYECTOS WEB/Bootstrap/Ejemplo1/botones.html",
+		"/C/Users/diana/Desktop/PROYECTOS WEB/Bootstrap/Ejemplo1/index.html",
+		"/C/Users/diana/Desktop/Cajas/css/newstyle.css",
+		"/C/Users/diana/Desktop/Cajas/css/mystyle.css",
+		"/C/Users/diana/Desktop/Cajas/estiloscss3.html",
+		"/C/Users/diana/Desktop/Cajas/index.html",
+		"/C/Users/diana/Desktop/Cajas/img/avengers.jpg",
+		"/C/Users/diana/AppData/Roaming/Sublime Text/Packages/User/ColorPicker.sublime-settings",
+		"/C/Users/diana/Desktop/cajass/cajas/elbicho.jpg",
+		"/C/Users/diana/Desktop/Cajas/img/himym.jpg",
+		"/C/Users/diana/Desktop/CAJAS 2/index.html",
+		"/C/Users/diana/Desktop/Practica 1/index1.html",
+		"/C/Users/diana/Desktop/Unidad 1/Prueba1.html",
+		"/C/Users/diana/Desktop/Unidad 1/Prueba2.html"
+	],
+	"find":
+	{
+		"height": 29.6
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "index.html",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 395,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								379,
+								379
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/HTML/HTML.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 29.6
+	},
+	"input":
+	{
+		"height": 42.2000007629
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "proyecto_grid.sublime-project",
+	"replace":
+	{
+		"height": 56.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 210.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
